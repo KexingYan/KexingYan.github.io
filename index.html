@@ -63,7 +63,7 @@
         "isPartOf": {
           "@id": "https://kexingyan.com/#website"
         },
-        "dateModified": "2026-07-31T16:32:46+08:00",
+        "dateModified": "2026-12-12T16:44:08-05:00",
         "inLanguage": [
           "en-CA",
           "zh-Hans"
@@ -431,6 +431,25 @@
       gap: 18px;
     }
 
+    .section-grid.research-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .research-list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .research-list .item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .research-list .item-actions {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
     .item {
       border: 1px solid var(--line);
       border-radius: 8px;
@@ -762,6 +781,12 @@
       }
     }
 
+    @media (max-width: 740px) {
+      .research-list {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
     @media (max-width: 540px) {
       .nav,
       main,
@@ -947,12 +972,36 @@
     </section>
 
     <section id="research" aria-labelledby="research-title">
-      <div class="section-grid">
+      <div class="section-grid research-grid">
         <div>
           <p class="section-kicker" data-i18n="research.kicker">03 Research</p>
-          <h2 id="research-title" data-i18n="research.title">Selected research paper.</h2>
+          <h2 id="research-title" data-i18n="research.title">Selected research papers.</h2>
         </div>
-        <div class="list">
+        <div class="list research-list">
+          <article class="item">
+            <div class="item-head">
+              <div>
+                <h3><a class="title-link" href="/research/pricing-the-missing-worker/" data-i18n="research.missingWorkerTitle">Pricing the Missing Worker: An Industry-Benchmark Tax on AI Labor Substitution</a></h3>
+                <p data-i18n="research.missingWorkerType">Working draft</p>
+              </div>
+              <time class="meta" datetime="2026-12" data-i18n="research.missingWorkerDate">December 2026</time>
+            </div>
+            <p data-i18n="research.missingWorkerAbstract1">
+              AI can reduce employment as firms replace fewer departing workers or freeze hiring. This paper models the cost of jobs that never materialize and compares an industry-benchmark tax with other responses to automation.
+            </p>
+            <p data-i18n="research.missingWorkerAbstract2">
+              In the main calibration, gradual AI progress reduces employment without layoffs beyond attrition, and industry-financed policies yield small welfare gains. A layoff tax performs best after a sudden AI productivity shock.
+            </p>
+            <div class="tags">
+              <span class="tag" data-i18n="research.tagAutomation">Automation</span>
+              <span class="tag" data-i18n="research.tagPublicEconomics">Public economics</span>
+              <span class="tag" data-i18n="research.tagLabourEconomics">Labour economics</span>
+            </div>
+            <div class="item-actions">
+              <a class="paper-link" href="/research/pricing-the-missing-worker/" data-i18n="research.readSummary">Read research summary</a>
+              <a class="paper-link" href="/papers/pricing-the-missing-worker.pdf" target="_blank" rel="noreferrer" data-i18n="research.readPaper">Read paper PDF</a>
+            </div>
+          </article>
           <article class="item">
             <div class="item-head">
               <div>
@@ -1082,12 +1131,12 @@
       <nav class="footer-links" aria-label="Footer navigation" data-i18n-attr="aria-label:footer.aria">
         <a href="#main-content" data-i18n="footer.home">Home</a>
         <a href="#about" data-i18n="footer.about">About Kexing Yan</a>
-        <a href="/research/microloan-quantity-size/" data-i18n="footer.research">Research paper</a>
+        <a href="#research" data-i18n="footer.research">Research papers</a>
         <a href="#contact" data-i18n="footer.contact">Contact</a>
       </nav>
       <p>
         <span data-i18n="footer.updatedLabel">Last updated</span>
-        <time datetime="2026-07-31" data-i18n="footer.updatedDate">31 July 2026</time>
+        <time datetime="2026-12-12" data-i18n="footer.updatedDate">12 December 2026</time>
       </p>
     </div>
   </footer>
@@ -1154,6 +1203,14 @@
           // Research
           "research.kicker": "03 · 研究",
           "research.title": "研究论文选。",
+          "research.missingWorkerTitle": "《为消失的岗位定价：对 AI 替代劳动力征收行业基准税》",
+          "research.missingWorkerType": "工作论文草稿",
+          "research.missingWorkerDate": "2026 年 12 月",
+          "research.missingWorkerAbstract1": "采用 AI 后，企业可以通过减少离职补员或暂停招聘来缩减用工。本文用模型分析岗位未能产生所带来的社会成本，并比较行业基准税与其他应对自动化的政策。",
+          "research.missingWorkerAbstract2": "在基准校准中，AI 渐进发展使就业随自然减员下降，行业自筹资金的政策带来的福利增益较小。AI 生产率突然跃升后，裁员税表现最佳。",
+          "research.tagAutomation": "自动化",
+          "research.tagPublicEconomics": "公共经济学",
+          "research.tagLabourEconomics": "劳动经济学",
           "research.paperTitle": "《小额信贷之数量与规模，各循其发展逻辑——来自 Kiva 的实证》",
           "research.paperType": "学生工作论文",
           "research.date": "2026 年 7 月",
@@ -1193,7 +1250,7 @@
           "footer.research": "研究论文",
           "footer.contact": "联系",
           "footer.updatedLabel": "最后更新",
-          "footer.updatedDate": "2026 年 7 月 31 日"
+          "footer.updatedDate": "2026 年 12 月 12 日"
         }
       };
 

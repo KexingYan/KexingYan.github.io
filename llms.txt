@@ -5,6 +5,8 @@
 ## Canonical resources
 
 - Homepage: https://kexingyan.com/
+- Pricing the Missing Worker (working draft): https://kexingyan.com/research/pricing-the-missing-worker/
+- Pricing the Missing Worker PDF: https://kexingyan.com/papers/pricing-the-missing-worker.pdf
 - Student working paper: https://kexingyan.com/research/microloan-quantity-size/
 - Paper PDF: https://kexingyan.com/papers/the-quantity-and-size-of-microloans.pdf
 - Public analysis code: https://github.com/KexingYan/kiva-microfinance-development
