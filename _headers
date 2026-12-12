@@ -14,6 +14,13 @@
   X-Content-Type-Options: nosniff
   Cache-Control: public, max-age=3600, must-revalidate
 
+/papers/pricing-the-missing-worker.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline
+  Content-Language: en-US
+  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=3600, must-revalidate
+
 /assets/images/*
   X-Content-Type-Options: nosniff
   Cache-Control: public, max-age=86400

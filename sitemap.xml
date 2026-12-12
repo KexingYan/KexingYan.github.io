@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kexingyan.com/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kexingyan.com/research/pricing-the-missing-worker/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://kexingyan.com/research/microloan-quantity-size/</loc>
@@ -15,6 +19,10 @@
   <url>
     <loc>https://kexingyan.com/photography/license/</loc>
     <lastmod>2026-08-08</lastmod>
+  </url>
+  <url>
+    <loc>https://kexingyan.com/papers/pricing-the-missing-worker.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://kexingyan.com/papers/the-quantity-and-size-of-microloans.pdf</loc>
