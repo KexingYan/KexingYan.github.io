@@ -3,10 +3,10 @@
   "copyrightYear": 2026,
   "pages": {
     "/": {
-      "dateModified": "2026-07-31",
-      "structuredDataDateModified": "2026-07-31T16:32:46+08:00",
-      "sitemapLastmod": "2026-07-31",
-      "reason": "Meaningful profile, accessibility, metadata, and internal-link revisions through Phase 15."
+      "dateModified": "2026-12-12",
+      "structuredDataDateModified": "2026-12-12T16:44:08-05:00",
+      "sitemapLastmod": "2026-12-12",
+      "reason": "Added Pricing the Missing Worker to the homepage research section."
     },
     "/photography/": {
       "dateModified": "2026-08-08",
@@ -27,6 +27,12 @@
       "sitemapLastmod": "2026-07-31",
       "work": "microloan-quantity-size",
       "reason": "Initial canonical HTML research page plus metadata and accessibility review."
+    },
+    "/research/pricing-the-missing-worker/": {
+      "dateModified": "2026-12-12",
+      "sitemapLastmod": "2026-12-12",
+      "work": "pricing-the-missing-worker",
+      "reason": "Added a research summary and public working-draft PDF."
     }
   },
   "works": {
@@ -35,9 +41,21 @@
       "citationDate": "2026-07-09",
       "visibleLabel": "Completed",
       "source": "Visible manuscript title page; this is not asserted as the website publication date."
+    },
+    "pricing-the-missing-worker": {
+      "dateCreated": "2026-12-12",
+      "citationDate": "2026-12-12",
+      "visibleLabel": "Draft revision",
+      "source": "December 2026 working-draft title page and manuscript revision dated 12 December 2026."
     }
   },
   "files": {
+    "/papers/pricing-the-missing-worker.pdf": {
+      "contentDate": "2026-12-12",
+      "metadataModified": "2026-12-12",
+      "sitemapLastmod": "2026-12-12",
+      "reason": "First public PDF of the December 2026 working draft."
+    },
     "/papers/the-quantity-and-size-of-microloans.pdf": {
       "contentDate": "2026-07-09",
       "metadataModified": "2026-07-31",

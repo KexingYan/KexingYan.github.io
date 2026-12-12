@@ -53,10 +53,12 @@ PUBLIC_FILES: dict[str, str] = {
     "photography/index.html": "html",
     "photography/license/index.html": "html",
     "research/microloan-quantity-size/index.html": "html",
+    "research/pricing-the-missing-worker/index.html": "html",
     "studio/index.html": "html-private",
     "studio/preview.html": "html-private",
     "studio/tests.html": "html-private",
     "papers/the-quantity-and-size-of-microloans.pdf": "research-pdf",
+    "papers/pricing-the-missing-worker.pdf": "research-pdf",
 }
 
 FORBIDDEN_TOP_LEVEL = {
@@ -257,9 +259,10 @@ def build(
     absolute_local_base = f"https://{DOMAIN}{LOCAL_PHOTOGRAPHY_ASSET_BASE}"
     for html_path in output_root.rglob("*.html"):
         html = html_path.read_text(encoding="utf-8")
-        html = html.replace(absolute_local_base, PHOTOGRAPHY_ASSET_BASE)
-        html = html.replace(LOCAL_PHOTOGRAPHY_ASSET_BASE, PHOTOGRAPHY_ASSET_BASE)
-        html_path.write_text(html, encoding="utf-8")
+        rewritten = html.replace(absolute_local_base, PHOTOGRAPHY_ASSET_BASE)
+        rewritten = rewritten.replace(LOCAL_PHOTOGRAPHY_ASSET_BASE, PHOTOGRAPHY_ASSET_BASE)
+        if rewritten != html:
+            html_path.write_text(rewritten, encoding="utf-8")
 
     # Recalculate records after the deterministic production rewrites.
     for record in records:
