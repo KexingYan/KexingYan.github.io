@@ -1,5 +1,5 @@
 :root {
-  --bg: #fbfbf8;
+  --bg: #faf7ef;
   --paper: #ffffff;
   --text: #171717;
   --muted: #66645f;
@@ -58,7 +58,7 @@ a {
   top: 0;
   z-index: 20;
   border-bottom: 1px solid var(--line);
-  background: rgba(251, 251, 248, 0.94);
+  background: rgba(250, 247, 239, 0.94);
   backdrop-filter: blur(14px);
 }
 

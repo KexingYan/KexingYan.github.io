@@ -1,10 +1,10 @@
 :root {
-  color-scheme: dark;
-  --photo-bg: #0b0b0b;
-  --photo-surface: #111111;
-  --photo-text: #efede8;
-  --photo-muted: #92908a;
-  --photo-line: rgba(255, 255, 255, 0.12);
+  color-scheme: light;
+  --photo-bg: #faf7ef;
+  --photo-surface: #f1ece1;
+  --photo-text: #171717;
+  --photo-muted: #666158;
+  --photo-line: #e1dbce;
   --photo-gutter: clamp(20px, 4.5vw, 76px);
   --photo-max: 1600px;
   --motion-fast: 220ms;
@@ -202,7 +202,7 @@ a:focus-visible {
 }
 
 .hero-photo .image-clip {
-  background: #080808;
+  background: var(--photo-surface);
 }
 
 .photo-caption {
@@ -381,7 +381,7 @@ dialog {
   margin: 0;
   padding: 0;
   border: 0;
-  background: #0b0b0b;
+  background: var(--photo-bg);
   color: var(--photo-text);
 }
 
@@ -638,7 +638,7 @@ dialog.is-closing::backdrop {
   block-size: fit-content;
   margin: auto;
   border: 1px solid var(--photo-line);
-  background: #111;
+  background: var(--photo-surface);
 }
 
 .license-dialog[open] .license-confirm {
@@ -660,7 +660,7 @@ dialog.is-closing::backdrop {
 }
 
 .license-confirm p {
-  color: #c3c0ba;
+  color: var(--photo-muted);
 }
 
 .license-actions {
@@ -729,7 +729,7 @@ dialog.is-closing::backdrop {
 
 .license-section p,
 .license-section li {
-  color: #c0bdb7;
+  color: var(--photo-muted);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 18px;
 }

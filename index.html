@@ -8,7 +8,7 @@
   <meta name="author" content="Kexing Yan / 严可行" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="baidu-site-verification" content="codeva-vWXLKxDtXl" />
-  <meta name="theme-color" content="#fbfbf8" />
+  <meta name="theme-color" content="#faf7ef" />
   <link rel="canonical" href="https://kexingyan.com/" />
 
   <meta property="og:type" content="website" />
@@ -63,7 +63,7 @@
         "isPartOf": {
           "@id": "https://kexingyan.com/#website"
         },
-        "dateModified": "2026-12-12T16:44:08-05:00",
+        "dateModified": "2026-12-13T16:05:53-05:00",
         "inLanguage": [
           "en-CA",
           "zh-Hans"
@@ -103,14 +103,13 @@
   </script>
   <style>
     :root {
-      --bg: #fbfbf8;
+      --bg: #faf7ef;
       --paper: #ffffff;
       --text: #171717;
       --muted: #666666;
       --soft: #6f6f6f;
       --line: #e8e5dc;
       --accent: #2454a6;
-      --accent-soft: #eef3ff;
       --max: 1080px;
       --motion-ui: 280ms;
       --motion-feature: 520ms;
@@ -165,7 +164,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(251, 251, 248, 0.92);
+      background: rgba(250, 247, 239, 0.92);
       border-bottom: 1px solid var(--line);
       backdrop-filter: blur(14px);
     }
@@ -262,12 +261,11 @@
     }
 
     .hero {
-      min-height: calc(100vh - 62px);
       display: grid;
       grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
       align-items: center;
       gap: 64px;
-      padding: 80px 0 72px;
+      padding: 96px 0 88px;
       border-top: 0;
     }
 
@@ -336,58 +334,20 @@
       color: #fff;
     }
 
-    .profile-panel {
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--paper);
-      padding: 26px;
-    }
-
-    .initials {
-      width: 76px;
-      height: 76px;
-      display: grid;
-      place-items: center;
-      margin-bottom: 28px;
-      border-radius: 8px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 26px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-
     .profile-list {
       display: grid;
-      gap: 14px;
+      gap: 10px;
       margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
     }
 
-    .profile-row {
-      display: grid;
-      grid-template-columns: 92px 1fr;
-      gap: 16px;
-      padding-top: 14px;
-      border-top: 1px solid var(--line);
-    }
-
-    .profile-row:first-of-type {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    .profile-row dt {
-      color: var(--soft);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .profile-row dd {
-      margin: 0;
+    .profile-affiliation {
       color: var(--text);
-      font-size: 14px;
+      font-weight: 650;
     }
 
     .section-grid {
@@ -767,7 +727,6 @@
       }
 
       .hero {
-        min-height: auto;
         padding-top: 56px;
       }
 
@@ -889,30 +848,14 @@
         </div>
       </div>
 
-      <aside class="profile-panel" aria-label="Profile summary" data-i18n-attr="aria-label:profile.aria">
-        <div class="initials">KY</div>
-        <dl class="profile-list">
-          <div class="profile-row">
-            <dt data-i18n="profile.schoolLabel">School</dt>
-            <dd data-i18n="profile.schoolValue">University of Toronto, St. George Campus</dd>
-          </div>
-          <div class="profile-row">
-            <dt data-i18n="profile.degreeLabel">Degree</dt>
-            <dd data-i18n="profile.degreeValue">Honours BSc in Economics and Statistics</dd>
-          </div>
-          <div class="profile-row">
-            <dt data-i18n="profile.focusLabel">Focus</dt>
-            <dd data-i18n="profile.focusValue">Data Analytics, Econometrics, Applied Research</dd>
-          </div>
-          <div class="profile-row">
-            <dt data-i18n="profile.classLabel">Class</dt>
-            <dd data-i18n="profile.classValue">2028</dd>
-          </div>
-          <div class="profile-row">
-            <dt data-i18n="profile.locationLabel">Location</dt>
-            <dd data-i18n="profile.locationValue">Toronto, Ontario, Canada</dd>
-          </div>
-        </dl>
+      <aside aria-label="Profile summary" data-i18n-attr="aria-label:profile.aria">
+        <ul class="profile-list" role="list">
+          <li class="profile-affiliation" data-i18n="profile.schoolValue">University of Toronto, St. George Campus</li>
+          <li data-i18n="profile.degreeValue">Honours BSc in Economics and Statistics</li>
+          <li data-i18n="profile.focusValue">Data Analytics, Econometrics, Applied Research</li>
+          <li data-i18n="profile.classValue">Class of 2028</li>
+          <li data-i18n="profile.locationValue">Toronto, Ontario, Canada</li>
+        </ul>
       </aside>
     </section>
 
@@ -1136,7 +1079,7 @@
       </nav>
       <p>
         <span data-i18n="footer.updatedLabel">Last updated</span>
-        <time datetime="2026-12-12" data-i18n="footer.updatedDate">12 December 2026</time>
+        <time datetime="2026-12-13" data-i18n="footer.updatedDate">13 December 2026</time>
       </p>
     </div>
   </footer>
@@ -1173,15 +1116,10 @@
           "hero.resume": "简历",
           // Profile card
           "profile.aria": "个人信息摘要",
-          "profile.schoolLabel": "学校",
           "profile.schoolValue": "University of Toronto，圣乔治校区",
-          "profile.degreeLabel": "学位",
           "profile.degreeValue": "理学荣誉学士（经济学与统计学）",
-          "profile.focusLabel": "方向",
           "profile.focusValue": "数据分析、计量经济学、应用研究",
-          "profile.classLabel": "预计毕业",
           "profile.classValue": "2028 届",
-          "profile.locationLabel": "所在地",
           "profile.locationValue": "多伦多，安大略省，加拿大",
           // About
           "about.kicker": "01 · 关于",
@@ -1250,7 +1188,7 @@
           "footer.research": "研究论文",
           "footer.contact": "联系",
           "footer.updatedLabel": "最后更新",
-          "footer.updatedDate": "2026 年 12 月 12 日"
+          "footer.updatedDate": "2026 年 12 月 13 日"
         }
       };
 
